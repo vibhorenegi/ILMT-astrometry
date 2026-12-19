@@ -1,6 +1,10 @@
 # ILMT-astrometry
 
-This pipeline performs precise astrometry on International Liquid Mirror Telescope (ILMT) TDI frames and writes the updated WCS information into the files.
+This pipeline performs precise astrometry on International Liquid Mirror Telescope (ILMT) TDI frames and writes the updated WCS information into the files. It is described in [Negi et al. (2026), PASP 138, 074506](https://doi.org/10.1088/1538-3873/ae863d).
+
+![Astrometric residuals of a calibrated ILMT frame against Gaia DR3](docs/images/astrometric_residuals.png)
+
+*Residuals of a calibrated ILMT i-band frame (20240207-0009) against Gaia DR3 in J2000. Left: offsets along the scan (RA) and across the detector (Dec), coloured by the other pixel coordinate. Right: their distributions, with σ ≈ 0.14″ in RA and 0.12″ in Dec.*
 
 ## Installation
 
@@ -70,4 +74,27 @@ requirements.txt     Python dependencies
 scripts/             current pipeline (steps 1-5) and config.py
 legacy/              earlier versions and chunk-based scripts, kept for reference
 data/                place the Gaia catalogue here (not tracked)
+docs/images/         figures used in this README
+```
+
+## How to cite
+
+If you use this pipeline in your work, please cite:
+
+> Negi, V., Dukiya, N., Mehra, G. S., et al. 2026, *Astrometric Calibration of the 4 m International Liquid Mirror Telescope Observations*, PASP, 138, 074506. [doi:10.1088/1538-3873/ae863d](https://doi.org/10.1088/1538-3873/ae863d) · [ADS](https://ui.adsabs.harvard.edu/abs/2026PASP..138g4506N/abstract)
+
+```bibtex
+@article{Negi2026,
+  author  = {Negi, Vibhore and Dukiya, Naveen and Mehra, Gokul Singh and Ailawadhi, Bhavya and
+             Dubey, Monalisa and Filali, Sara and Hickson, Paul and Kumar, Brajesh and
+             Kumari, Priyanshi and Mishra, Sapna and Misra, Kuntal and Pradhan, Bikram and
+             Pranshu, Kumar and Surdej, Jean and Yadav, Sarvesh Kumar},
+  title   = {Astrometric Calibration of the 4 m International Liquid Mirror Telescope Observations},
+  journal = {Publications of the Astronomical Society of the Pacific},
+  year    = {2026},
+  volume  = {138},
+  number  = {7},
+  pages   = {074506},
+  doi     = {10.1088/1538-3873/ae863d}
+}
 ```
