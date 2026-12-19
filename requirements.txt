@@ -1,0 +1,11 @@
+numpy
+scipy
+astropy
+astroquery
+sep
+lmfit
+novas
+matplotlib
+seaborn
+pandas
+pyarrow

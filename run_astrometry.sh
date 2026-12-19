@@ -1,8 +1,5 @@
-start=`date +%s`
-python full_gaia_query.py $1
-python epoch_conversion_full_eq_obs.py $1
-python final_transformations.py $1
-python update_wcs_server.py $1
-rm -rf ../extras/*.txt ../extras/*.dat ../extras/chunk*.fits ../extras/new*.fits ../extras/chunk*.pdf
-end=`date +%s`
-echo Execution time was `expr $end - $start` seconds.
+#!/bin/sh
+# Run the ILMT astrometry pipeline on one or more frames.
+# Usage: sh run_astrometry.sh frame1.fits [frame2.fits ...]
+DIR="$(cd "$(dirname "$0")" && pwd)"
+python "$DIR/run_astrometry.py" "$@"
