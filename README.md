@@ -5,7 +5,7 @@ This pipeline performs precise astrometry on International Liquid Mirror Telesco
 ## Installation
 
 ```bash
-git clone https://github.com/Vibhore-ARIES/ILMT-astrometry.git
+git clone https://github.com/vibhorenegi/ILMT-astrometry.git
 cd ILMT-astrometry
 pip install -r requirements.txt
 ```
