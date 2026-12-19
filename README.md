@@ -4,7 +4,7 @@ This pipeline performs precise astrometry on International Liquid Mirror Telesco
 
 ![Astrometric residuals of a calibrated ILMT frame against Gaia DR3](docs/images/astrometric_residuals.png)
 
-*Residuals of a calibrated ILMT i-band frame (20240207-0009) against Gaia DR3 in J2000. Left: offsets along the scan (RA) and across the detector (Dec), coloured by the other pixel coordinate. Right: their distributions, with σ ≈ 0.14″ in RA and 0.12″ in Dec.*
+*Positions from a calibrated ILMT i-band frame (20240207-0006) compared with ~15,300 Gaia DR3 stars (J2000). Left: offsets in RA and Dec with the 1σ ellipse. Middle: their distributions (robust σ ≈ 0.12″ in RA, 0.10″ in Dec). Right: median offset along the drift scan.*
 
 ## Installation
 
